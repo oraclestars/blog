@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url><loc>/blog/software-builder</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/apk-inspector</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/design-builder</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/poster-studio</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/staticscan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/malware-analyzer</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/hardening-checklist</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/log-analyzer</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/excel-powerbi-kit</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/bot-telegram-osint</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/domain-ssl-inspector</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/practical-tech</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/ai-prompt-lab</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/engineer-tools</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/autocad-helper</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/snippet-hub</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/reverse-workbench</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/video-editing-kit</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/automation-scan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/networkscan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/iot-hardware</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/cloud-server</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/ai-data</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/game-mod</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/blog/other-tools</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>

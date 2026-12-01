@@ -1,0 +1,6 @@
+{
+  "name": "BSDblog — BAGASY1AHblog",
+  "description": "Immersive 3D WebGL architectural journey and catalog of 25 tools, projects, security checklists, documentation, and articles by BAGASY1AHblog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
